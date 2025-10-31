@@ -1,0 +1,22 @@
+{
+  "train": {
+    "negatives": 157,
+    "positives": 107
+  },
+  "val": {
+    "negatives": 34,
+    "positives": 23
+  },
+  "test": {
+    "negatives": 34,
+    "positives": 23
+  },
+  "roi_size": [
+    640,
+    320
+  ],
+  "mapping": {
+    "negative": 0,
+    "positive": 1
+  }
+}

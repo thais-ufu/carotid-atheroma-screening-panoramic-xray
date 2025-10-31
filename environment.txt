@@ -1,0 +1,8 @@
+CPU: Intel Core i7
+GPU: NVIDIA GeForce RTX 2060 (6 GB)
+Python: 3.x
+TensorFlow: 2.19.0
+Keras: 3.10.0
+OS: Windows 10 / WSL2
+Batch size: 16
+Input size: 640 x 320 (grayscale replicated to 3 channels)

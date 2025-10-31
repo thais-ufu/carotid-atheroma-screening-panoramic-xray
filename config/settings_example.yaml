@@ -1,0 +1,15 @@
+data_root: "./processed_roi_640x320"
+img_width: 640
+img_height: 320
+batch_size: 16
+warmup_epochs: 5
+finetune_epochs: 20
+warmup_lr: 1e-3
+finetune_lr: 1e-5
+unfreeze_ratio: 0.7
+dropout: 0.3
+class_weights:
+  negative: 0.8408
+  positive: 1.2336
+val_metric: "AUC"
+model_output_dir: "./runs_mnetv2_roi_640x320_v2"
